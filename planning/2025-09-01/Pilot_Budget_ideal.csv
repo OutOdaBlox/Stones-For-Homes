@@ -1,0 +1,6 @@
+SKU,Target_units,Materials_buy_NZD,Packaging_buy_NZD,Total_initial_spend_NZD,Expected_revenue_NZD,Breakeven_units,Cash_buffer_NZD
+SFH-DEC-S,40,25.60,26.00,51.60,720.00,5,5.16
+SFH-DEC-M,20,25.60,15.20,40.80,580.00,3,4.08
+SFH-DEC-SMP,40,12.80,19.60,32.40,540.00,4,3.24
+SFH-STK-60R-12,20,59.20,4.40,63.60,400.00,5,6.36
+TOTAL,120,123.20,65.20,188.40,2240.00,,18.84

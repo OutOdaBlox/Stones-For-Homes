@@ -1,0 +1,39 @@
+﻿# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Office docs (keep markdown)
+*.docx
+*.xlsx
+*.pptx
+~$*
+
+# Temp files
+*.bak
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Node/npm caches
+node_modules/
+.npm/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/

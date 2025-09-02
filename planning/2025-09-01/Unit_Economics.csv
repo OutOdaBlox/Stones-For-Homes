@@ -1,0 +1,5 @@
+SKU,Materials_cost_NZD,Packaging_cost_NZD,Labor_cost_NZD,Fees_per_unit_NZD,COGS_NZD,Price_NZD,Gross_margin_percent
+SFH-DEC-S,0.64,0.65,3.00,1.80,6.09,18.00,66.17%
+SFH-DEC-M,1.28,0.76,4.50,2.90,9.44,29.00,67.45%
+SFH-DEC-SMP,0.32,0.49,2.40,1.35,4.56,13.50,66.22%
+SFH-STK-60R-12,2.96,0.22,1.50,2.00,6.68,20.00,66.60%
